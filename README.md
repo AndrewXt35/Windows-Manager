@@ -130,4 +130,4 @@ pacman -S mingw-w64-ucrt-x86\_64-toolchain
 =======
 # Andrew-portfolio
 Personal portfolio showcasing real-world software projects and applications.
->>>>>>> 3a9e3f66c2a1fe1a591e159891252d9ce0732d5b
+>>>>>>> 
